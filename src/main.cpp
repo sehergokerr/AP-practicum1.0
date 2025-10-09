@@ -1,11 +1,14 @@
-#include <iostream>
 #include "hello.h"
-//##include "hello.cpp"
+#include <iostream>
 
-
-
+using namespace std;
+// ##include "hello.cpp"
 
 int main() {
+
     hello();
+
+    cout << "ddddd      " << endl;
+
     return 0;
 }
