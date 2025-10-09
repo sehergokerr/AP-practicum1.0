@@ -6,5 +6,5 @@
 #include <iostream>
 
 void hello() {
-    std::cout << "Hello worlllld!" << std::endl;
+    std::cout << "Hello worlllld !" << std::endl;
 }
